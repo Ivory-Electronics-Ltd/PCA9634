@@ -19,5 +19,8 @@
   "license": "MIT",
   "frameworks": "*",
   "platforms": "*",
-  "headers": "PCA9634.h"
+  "headers": "PCA9634.h",
+  "build": {
+    "srcFilter": "+<PCA9634.cpp> -<PCA9685_Wrapper.cpp>"
+  }
 }
